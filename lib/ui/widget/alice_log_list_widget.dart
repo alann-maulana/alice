@@ -139,7 +139,7 @@ class AliceLogEntryWidget extends StatelessWidget {
       case DiagnosticLevel.summary:
         return Colors.black;
       case DiagnosticLevel.error:
-        return theme.errorColor;
+        return theme.colorScheme.error;
       case DiagnosticLevel.off:
         return Colors.purple;
     }
